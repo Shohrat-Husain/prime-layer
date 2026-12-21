@@ -8,7 +8,7 @@ export default function TechMarquee() {
   return (
     <div
       id="marquee"
-      aria-label="Core corporate IT and engineering capabilities"
+      aria-label="Core corporate IT capabilities"
       className="relative overflow-hidden border-y border-slate-200 bg-[#f1f5f9] py-3.5 text-slate-700"
     >
       <div className="marquee-track relative z-20 font-mono-tech items-center gap-8 text-xs font-semibold tracking-[0.16em] uppercase">

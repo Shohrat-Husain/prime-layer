@@ -1,7 +1,7 @@
 export const SITE_CONFIG = {
   brandName: "PrimeLayer",
-  brandSuffix: "IT & AI",
-  tagline: "Reliable IT. Clear Solutions. Corporate Tech & Apps.",
+  brandSuffix: "IT",
+  tagline: "Reliable IT. Clear Solutions. Corporate Tech Support.",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "support@primelayer.in",
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "7905017003",
 } as const;
@@ -84,71 +84,16 @@ export const IT_SERVICES: ServiceItem[] = [
   },
 ];
 
-export type ExpertiseCategory = "frontend" | "backend-ai";
-
-export interface ExpertiseItem {
-  id: string;
-  number: string;
-  category: ExpertiseCategory;
-  badge: string;
-  title: string;
-  description: string;
-  tags: string[];
-}
-
-export const FULLSTACK_AI_EXPERTISE: ExpertiseItem[] = [
-  {
-    id: "fe-webapps",
-    number: "01",
-    category: "frontend",
-    badge: "APPS & FRONTEND",
-    title: "Mobile & Web App Development",
-    description:
-      "Custom iOS, Android, React Native, and Next.js Web Applications engineered with secure auth, offline sync, and modern corporate UIs.",
-    tags: ["React Native", "iOS & Android", "Next.js", "TypeScript"],
-  },
-  {
-    id: "fe-3d-motion",
-    number: "02",
-    category: "frontend",
-    badge: "MODERN FRONTEND UI",
-    title: "Fast, Interactive Corporate Web Platforms",
-    description:
-      "Clean, mobile-first web platforms and client portals engineered with GSAP micro-interactions, accessible UIs, and top Core Web Vitals.",
-    tags: ["Next.js", "GSAP Motion", "Tailwind CSS", "Core Web Vitals"],
-  },
-  {
-    id: "be-apis",
-    number: "03",
-    category: "backend-ai",
-    badge: "BACKEND & CLOUD",
-    title: "Scalable APIs & Cloud Backends",
-    description:
-      "Production REST & GraphQL backends, database architecture, SSO authentication, and cloud deployments built for corporate reliability.",
-    tags: ["Node.js", "Python / FastAPI", "PostgreSQL", "Docker & Cloud"],
-  },
-  {
-    id: "be-ai-agents",
-    number: "04",
-    category: "backend-ai",
-    badge: "AI & AUTOMATION",
-    title: "Custom AI Agents, RAG & Helpdesk Bots",
-    description:
-      "LLM-powered internal knowledge search (RAG), WhatsApp & Email AI assistants, and automated IT ticket triage workflows.",
-    tags: ["LLM APIs", "RAG & Vector DB", "IT Ticket AI", "WhatsApp Bots"],
-  },
-];
-
 export const MARQUEE_STACK = [
   "microsoft 365",
   "corporate helpdesk",
   "endpoint security",
   "network & cloud",
-  "ios & android apps",
-  "next.js",
-  "python / fastapi",
-  "node.js",
-  "ai & rag bots",
+  "entra id / active directory",
+  "intune & patching",
+  "vpn & firewalls",
+  "laptop onboarding",
+  "backup & recovery",
   "amc support",
 ];
 
@@ -156,7 +101,7 @@ export const METRICS_STRIP = [
   { value: "5+ Yrs", label: "Corporate IT Experience" },
   { value: "99.9%", label: "Target System Uptime" },
   { value: "2–4h", label: "Fast Response SLA" },
-  { value: "24/7", label: "AMC & AI Support" },
+  { value: "24/7", label: "AMC Support Coverage" },
 ];
 
 export interface CorporateExperienceItem {
@@ -183,14 +128,6 @@ export const CORPORATE_EXPERIENCE: CorporateExperienceItem[] = [
     impact:
       "Hands-on corporate experience configuring VPNs, firewalls, automated backups, employee laptop rollouts, and zero-downtime email migrations.",
     skills: ["Exchange Online", "VPN & Firewalls", "Backup Audits", "Zero-Touch Onboarding"],
-  },
-  {
-    period: "DIGITAL PRODUCTS & AI ENGINEERING",
-    role: "Full-Stack, Mobile Apps & AI Solutions Architect",
-    environment: "Internal Corporate Portals, Mobile Apps & Automation",
-    impact:
-      "Building custom internal dashboards, iOS/Android mobile apps, Next.js 3D experiences, and AI helpdesk automation bots that cut manual IT ticket volume.",
-    skills: ["Next.js & React Native", "Three.js & GSAP", "Python / FastAPI", "LLM RAG Automation"],
   },
 ];
 
@@ -256,7 +193,7 @@ export interface TeamMember {
   experience: string;
   summary: string;
   image: string;
-  variant: "it" | "ai";
+  variant: "it";
 }
 
 export const TEAM_MEMBERS: TeamMember[] = [
@@ -283,22 +220,6 @@ export const TEAM_MEMBERS: TeamMember[] = [
       "Focused on fast remote troubleshooting, laptop provisioning, SLA ticket resolution, and employee onboarding.",
     image: "/images/specialist-portrait.jpg",
     variant: "it",
-  },
-  {
-    role: "Mobile Apps & Frontend Lead",
-    experience: "Full-Stack & Apps",
-    summary:
-      "Builds iOS/Android React Native apps, Next.js corporate portals, and crisp mobile-first interfaces.",
-    image: "/images/mobile-lead-portrait.jpg",
-    variant: "ai",
-  },
-  {
-    role: "Backend & AI Automation Architect",
-    experience: "Cloud & AI Systems",
-    summary:
-      "Engineers Python/FastAPI & Node.js backends, RAG knowledge assistants, and WhatsApp/Email automation.",
-    image: "/images/architect-portrait.jpg",
-    variant: "ai",
   },
 ];
 
@@ -347,17 +268,6 @@ export const SHOWCASE_SLIDES: CarouselSlide[] = [
     alt: "Enterprise server infrastructure racks with fiber cabling",
     highlights: ["Backup Verification", "Firewall & Switch Ops", "Scheduled Audits"],
   },
-  {
-    id: "slide-apps",
-    tag: "MOBILE APPS, WEB & AI AUTOMATION",
-    title: "Custom iOS, Android Apps & AI Helpdesk Bots",
-    description:
-      "Need an internal employee app, customer mobile platform, or WhatsApp/RAG AI assistant? Our full-stack team builds production apps integrated with your stack.",
-    metric: "iOS · Android · Web",
-    image: "/images/app-team.jpg",
-    alt: "Software and app engineers collaborating in a bright corporate office",
-    highlights: ["React Native Apps", "Next.js Portals", "WhatsApp & AI Bots"],
-  },
 ];
 
 export const PROCESS_STEPS = [
@@ -366,28 +276,28 @@ export const PROCESS_STEPS = [
     tag: "// audit",
     title: "Understand",
     description:
-      "We review your current IT setup, user count, Microsoft 365 environment, or App/AI project goals.",
+      "We review your current IT setup, user count, Microsoft 365 environment, and support goals.",
   },
   {
     step: "02",
     tag: "// plan",
     title: "Agree a plan",
     description:
-      "We confirm the SLA response hours, AMC tier or sprint scope, pricing, and security access before starting.",
+      "We confirm the SLA response hours, AMC tier, pricing, and security access before starting.",
   },
   {
     step: "03",
     tag: "// execute",
-    title: "Stabilize & build",
+    title: "Stabilize",
     description:
-      "We resolve immediate IT bottlenecks, standardize onboarding/security, or ship your Mobile/Web App & AI systems.",
+      "We resolve immediate IT bottlenecks and standardize onboarding, email, and endpoint security.",
   },
   {
     step: "04",
     tag: "// govern",
     title: "Support & improve",
     description:
-      "We run proactive maintenance, track tickets clearly, and continuously optimize your IT & engineering stack.",
+      "We run proactive maintenance, track tickets clearly, and continuously optimize your IT operations.",
   },
 ];
 
@@ -399,10 +309,6 @@ export const FAQ_ITEMS = [
   {
     q: "What IT services are included in your AMC plans?",
     a: "Remote L1–L2 helpdesk support, Microsoft 365 & Outlook troubleshooting, new employee laptop setup, patch/health checks, and scheduled on-site visits in Gold & Platinum plans.",
-  },
-  {
-    q: "Do you also build Mobile Apps, Websites, and AI tools?",
-    a: "Yes! Alongside corporate IT support, we build iOS & Android Mobile Apps, Next.js 3D web platforms, scalable APIs, and custom AI chatbots/RAG automation.",
   },
   {
     q: "How quickly can we get started or connect on WhatsApp?",
@@ -421,12 +327,5 @@ export const SERVICE_OPTIONS = {
     "IT AMC - Silver Plan",
     "IT AMC - Gold Plan",
     "IT AMC - Platinum Plan",
-  ],
-  fullStackAi: [
-    "Mobile & Web App Development (iOS / Android / Next.js)",
-    "Frontend & 3D Web App (Next.js / Three.js / GSAP)",
-    "Backend API & Cloud Architecture",
-    "Custom AI Chatbot / RAG / Automation",
-    "Full-Stack Web, Apps & AI Development",
   ],
 };

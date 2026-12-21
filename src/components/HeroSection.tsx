@@ -10,7 +10,7 @@ import {
   Monitor,
   Server,
   ShieldCheck,
-  Smartphone,
+  UserCheck,
 } from "lucide-react";
 import { buildWhatsAppUrl } from "@/data/siteContent";
 import WhatsAppIcon from "./WhatsAppIcon";
@@ -55,7 +55,7 @@ export default function HeroSection() {
   }, []);
 
   const whatsappHref = buildWhatsAppUrl(
-    "Hi PrimeLayer IT & AI, I need Corporate IT Support, Microsoft 365, or Apps/AI services."
+    "Hi PrimeLayer IT, I need Corporate IT Support or Microsoft 365 assistance."
   );
 
   return (
@@ -97,7 +97,7 @@ export default function HeroSection() {
         <div>
           <div className="gs-hero-stagger inline-flex items-center gap-2 rounded-full border border-sky-400/35 bg-sky-400/10 px-3.5 py-1.5 font-mono-tech text-xs font-semibold tracking-wider text-[#38bdf8] uppercase">
             <span className="h-2 w-2 rounded-full bg-[#38bdf8]" />
-            CORPORATE IT SUPPORT · MICROSOFT 365 · APPS &amp; AI
+            CORPORATE IT SUPPORT · MICROSOFT 365 · AMC
           </div>
 
           <h1 className="gs-hero-stagger font-display mt-5 mb-5 text-[clamp(2.15rem,5vw,3.95rem)] leading-[1.15] font-bold tracking-tight text-white">
@@ -116,7 +116,7 @@ export default function HeroSection() {
               5+ years of active corporate IT experience
             </strong>
             , we keep growing teams productive—handling remote helpdesk, Microsoft 365, employee
-            onboarding, and infrastructure, plus Mobile &amp; Web Apps and AI automation.
+            onboarding, and office infrastructure with clear SLAs.
           </p>
 
           <div className="gs-hero-stagger flex flex-col gap-3 sm:flex-row sm:flex-wrap">
@@ -157,7 +157,7 @@ export default function HeroSection() {
             </span>
             <span className="flex items-center gap-2">
               <CheckCircle2 className="h-4 w-4 text-emerald-400" />
-              IT, Mobile Apps &amp; AI Ready
+              Structured SLA Ticketing
             </span>
           </div>
         </div>
@@ -225,13 +225,13 @@ export default function HeroSection() {
 
               <div className="flex items-start gap-3 rounded-2xl border border-white/10 bg-white/[0.04] p-3.5">
                 <span className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-indigo-500/20 text-indigo-300">
-                  <Smartphone className="h-4 w-4" />
+                  <UserCheck className="h-4 w-4" />
                 </span>
                 <div>
-                  <h2 data-bot-target="hero-apps" className="text-sm font-bold text-white">
-                    Apps &amp; AI Bots
+                  <h2 data-bot-target="hero-onboarding" className="text-sm font-bold text-white">
+                    IT Onboarding
                   </h2>
-                  <p className="mt-0.5 text-xs text-slate-300">iOS, Android &amp; automation</p>
+                  <p className="mt-0.5 text-xs text-slate-300">Laptops, SSO &amp; access</p>
                 </div>
               </div>
             </div>

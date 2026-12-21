@@ -4,8 +4,7 @@ import { useEffect, useRef, type MouseEvent } from "react";
 import { useRouter } from "next/navigation";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { AMC_PLANS, buildWhatsAppUrl } from "@/data/siteContent";
-import WhatsAppIcon from "./WhatsAppIcon";
+import { AMC_PLANS } from "@/data/siteContent";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -49,10 +48,6 @@ export default function PricingSection({ onSelectService }: PricingSectionProps)
     return () => ctx.revert();
   }, []);
 
-  const aiQuoteWaUrl = buildWhatsAppUrl(
-    "Hi PrimeLayer IT & AI, I want a quote for Mobile/Web Apps or Full-Stack AI development."
-  );
-
   return (
     <section
       ref={sectionRef}
@@ -62,7 +57,7 @@ export default function PricingSection({ onSelectService }: PricingSectionProps)
       <div className="relative z-20 mx-auto w-[min(1200px,92%)]">
         <div className="mx-auto mb-12 max-w-[700px] text-center">
           <div className="font-mono-tech text-xs font-bold tracking-[0.16em] text-[#2563eb] uppercase">
-            AMC &amp; ENGINEERING PLANS
+            IT AMC PLANS
           </div>
           <h2 className="font-display mt-2.5 mb-3 text-[clamp(1.85rem,4vw,2.75rem)] leading-[1.12] font-bold tracking-tight text-[#0f172a]">
             Simple,{" "}
@@ -71,8 +66,8 @@ export default function PricingSection({ onSelectService }: PricingSectionProps)
             </span>
           </h2>
           <p className="text-base text-[#475569]">
-            Choose a monthly IT AMC plan that fits your team size, or partner with us for Mobile &amp;
-            Web Apps and AI engineering.
+            Choose a monthly IT AMC plan that fits your team size—with predictable remote and
+            on-site support.
           </p>
         </div>
 
@@ -124,43 +119,6 @@ export default function PricingSection({ onSelectService }: PricingSectionProps)
               </a>
             </div>
           ))}
-        </div>
-
-        {/* Custom Apps, Full-Stack & AI Studio Banner */}
-        <div className="mt-8 grid grid-cols-1 items-center gap-6 rounded-3xl bg-[#091428] p-7 text-white lg:grid-cols-[1fr_auto] lg:p-10">
-          <div>
-            <div className="font-mono-tech text-xs font-bold tracking-[0.16em] text-[#38bdf8] uppercase">
-              APPS, FULL-STACK &amp; AI STUDIO
-            </div>
-            <h3 className="font-display mt-2 mb-2 text-2xl font-bold text-white">
-              Need a Mobile App, Corporate Web Portal, or AI Chatbot?
-            </h3>
-            <p className="max-w-2xl text-sm leading-relaxed text-slate-300">
-              Fixed-scope project sprints or monthly engineering retainers for iOS/Android Apps,
-              Next.js platforms, FastAPI/Node backends, and RAG automation.
-            </p>
-          </div>
-
-          <div className="flex flex-col gap-3 sm:flex-row">
-            <a
-              href="#contact"
-              onClick={(e) =>
-                handlePlanClick(e, "Mobile & Web App Development (iOS / Android / Next.js)")
-              }
-              className="inline-flex items-center justify-center rounded-xl bg-[#2563eb] px-6 py-3.5 text-sm font-bold text-white transition hover:bg-[#1d4ed8]"
-            >
-              Request Quote →
-            </a>
-            <a
-              href={aiQuoteWaUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#25d366] px-5 py-3.5 text-sm font-bold text-[#052e16] transition hover:bg-[#20ba5a]"
-            >
-              <WhatsAppIcon className="h-4 w-4" />
-              WhatsApp Quote
-            </a>
-          </div>
         </div>
       </div>
     </section>

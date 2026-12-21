@@ -6,9 +6,9 @@ const faviconSvg = encodeURIComponent(
 );
 
 export const metadata: Metadata = {
-  title: "PrimeLayer IT & AI | Reliable IT. Full-Stack & AI Solutions.",
+  title: "PrimeLayer IT | Reliable Corporate IT Support & AMC.",
   description:
-    "PrimeLayer IT & AI provides dependable remote IT support, Microsoft 365 assistance, infrastructure services, plus Full-Stack Web Engineering (Next.js, Three.js, GSAP) and custom Backend AI automation.",
+    "PrimeLayer IT provides dependable remote IT support, Microsoft 365 assistance, employee onboarding, helpdesk ticketing, and infrastructure support for growing businesses.",
   alternates: {
     canonical: "https://primelayer.in/",
   },
@@ -16,9 +16,9 @@ export const metadata: Metadata = {
     icon: `data:image/svg+xml,${faviconSvg}`,
   },
   openGraph: {
-    title: "PrimeLayer IT & AI | Reliable IT. Full-Stack & AI Solutions.",
+    title: "PrimeLayer IT | Reliable Corporate IT Support & AMC.",
     description:
-      "Practical IT support, Full-Stack web engineering, and custom AI automation for growing businesses.",
+      "Practical corporate IT support, Microsoft 365 administration, onboarding, and infrastructure management for growing businesses.",
     type: "website",
     url: "https://primelayer.in/",
     images: ["https://primelayer.in/og-image.jpg"],
@@ -37,13 +37,13 @@ export const viewport: Viewport = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  name: "PrimeLayer IT & AI",
+  name: "PrimeLayer IT",
   url: "https://primelayer.in",
   email: "support@primelayer.in",
   description:
-    "Remote IT support, Microsoft 365 assistance, IT onboarding, infrastructure support, Full-Stack web development, and AI automation for growing businesses.",
+    "Remote IT support, Microsoft 365 assistance, IT onboarding, helpdesk ticketing, and infrastructure support for growing businesses.",
   areaServed: ["IN", "Worldwide"],
-  slogan: "Reliable IT. Clear Solutions. Powered by Full-Stack & AI.",
+  slogan: "Reliable IT. Clear Solutions. Corporate Tech Support.",
 };
 
 export default function RootLayout({

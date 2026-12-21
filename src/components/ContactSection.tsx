@@ -18,9 +18,8 @@ interface NoticeState {
 const QUICK_CHIPS = [
   "Remote IT support",
   "Microsoft 365 & email",
+  "IT setup & onboarding",
   "IT AMC - Gold Plan",
-  "Mobile & Web App Development (iOS / Android / Next.js)",
-  "Custom AI Chatbot / RAG / Automation",
 ];
 
 export default function ContactSection({
@@ -48,12 +47,12 @@ export default function ContactSection({
 
   const buildInquirySummary = () =>
     [
-      "Hi PrimeLayer IT & AI,",
+      "Hi PrimeLayer IT,",
       `Name: ${name.trim() || "Visitor"}`,
       `Email: ${email.trim() || "Not provided"}`,
       phone.trim() ? `Phone: ${phone.trim()}` : null,
       `Service: ${service || "General Inquiry"}`,
-      `Requirement: ${message.trim() || "I would like to discuss my technology needs."}`,
+      `Requirement: ${message.trim() || "I would like to discuss my IT support needs."}`,
     ]
       .filter(Boolean)
       .join("\n");
@@ -160,7 +159,7 @@ export default function ContactSection({
   };
 
   const directWaHref = buildWhatsAppUrl(
-    "Hi PrimeLayer IT & AI, I would like to connect regarding IT Support, Apps, or AI services."
+    "Hi PrimeLayer IT, I would like to connect regarding Corporate IT Support or AMC plans."
   );
 
   return (
@@ -181,7 +180,7 @@ export default function ContactSection({
           </h2>
           <p className="text-base text-[#475569]">
             Send us an email inquiry or connect immediately on WhatsApp—for corporate IT support,
-            AMC plans, Mobile/Web Apps, or AI automation.
+            Microsoft 365, or AMC plans.
           </p>
         </div>
 
@@ -197,8 +196,8 @@ export default function ContactSection({
                 What can we help you solve?
               </h3>
               <p className="mb-7 text-sm leading-relaxed text-slate-300">
-                Whether you need daily corporate IT support, Microsoft 365 help, or a custom App /
-                AI system, message us directly.
+                Whether you need daily corporate IT support, Microsoft 365 help, or an ongoing AMC
+                plan, message us directly.
               </p>
 
               <div className="space-y-5">
@@ -381,13 +380,6 @@ export default function ContactSection({
                       </option>
                     ))}
                   </optgroup>
-                  <optgroup label="Apps, Full-Stack &amp; AI">
-                    {SERVICE_OPTIONS.fullStackAi.map((opt) => (
-                      <option key={opt} value={opt}>
-                        {opt}
-                      </option>
-                    ))}
-                  </optgroup>
                   <option value="Other / not sure yet">Other / not sure yet</option>
                 </select>
               </div>
@@ -402,7 +394,7 @@ export default function ContactSection({
                 name="message"
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
-                placeholder="Describe your corporate IT support, Microsoft 365, Mobile/Web App, or AI needs…"
+                placeholder="Describe your corporate IT support, Microsoft 365, onboarding, or AMC needs…"
                 required
                 className="min-h-[115px] w-full resize-y rounded-xl border border-slate-300 bg-white px-3.5 py-3 text-sm text-[#0f172a] placeholder-slate-400 outline-none transition focus:border-[#2563eb] focus:ring-3 focus:ring-blue-500/15"
               />

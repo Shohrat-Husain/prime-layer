@@ -65,11 +65,11 @@ export default function TeamProcessSection({
               </h2>
               <p className="text-base text-[#475569]">
                 Our team brings hands-on enterprise discipline—live SLA ticket governance, Microsoft
-                365 tenant administration, onboarding, security patching, and full-stack automation.
+                365 tenant administration, onboarding, security patching, and endpoint security.
               </p>
             </div>
 
-            <div className="grid grid-cols-1 gap-5 lg:grid-cols-3">
+            <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
               {CORPORATE_EXPERIENCE.map((exp) => (
                 <article
                   key={exp.role}
@@ -113,15 +113,15 @@ export default function TeamProcessSection({
           <div className="grid grid-cols-1 items-center gap-8 rounded-3xl bg-[#091428] p-8 lg:grid-cols-[1.15fr_0.85fr] lg:p-12">
             <div>
               <div className="font-mono-tech text-xs font-bold tracking-[0.16em] text-[#38bdf8] uppercase">
-                WHY PRIMELAYER IT &amp; AI
+                WHY PRIMELAYER IT
               </div>
               <h2 className="font-display mt-2.5 mb-3 text-[clamp(1.6rem,3.6vw,2.4rem)] leading-tight font-bold text-white">
                 Corporate-grade reliability without enterprise overhead.
               </h2>
               <p className="max-w-2xl text-base leading-relaxed text-slate-300">
                 Because our engineers actively work inside real corporate IT environments, we bring
-                structured SLAs, clear documentation, proactive security, and custom App/AI
-                automation directly to your business.
+                structured SLAs, clear documentation, proactive security, and dependable day-to-day
+                support directly to your business.
               </p>
             </div>
 

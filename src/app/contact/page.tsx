@@ -29,7 +29,7 @@ export default function ContactPage() {
         <PageHeader
           eyebrow="GET IN TOUCH · EMAIL & WHATSAPP"
           title="Let's solve your"
-          highlight="IT & engineering needs."
+          highlight="IT support needs."
           description="Send us an email inquiry or connect immediately on WhatsApp. Typical response time: 2–4 business hours."
           backgroundImage="/images/app-team.jpg"
         />

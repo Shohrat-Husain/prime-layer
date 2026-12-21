@@ -42,7 +42,7 @@ export async function POST(req: NextRequest) {
     }
 
     const formattedText = [
-      `New PrimeLayer IT & AI Inquiry`,
+      `New PrimeLayer IT Inquiry`,
       `--------------------------------`,
       `Name: ${name}`,
       `Email: ${email}`,
@@ -99,7 +99,7 @@ export async function POST(req: NextRequest) {
         body: JSON.stringify({
           access_key: web3Key,
           subject,
-          from_name: "PrimeLayer IT & AI Website",
+          from_name: "PrimeLayer IT Website",
           name,
           email,
           phone: phone || "Not provided",

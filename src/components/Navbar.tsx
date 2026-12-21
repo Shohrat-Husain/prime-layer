@@ -9,7 +9,7 @@ import WhatsAppIcon from "./WhatsAppIcon";
 
 const NAV_LINKS = [
   { href: "/", icon: Home, label: "Home", subtitle: "Corporate IT Overview" },
-  { href: "/services", icon: Layers, label: "IT Services", subtitle: "Helpdesk, M365, Apps & AI" },
+  { href: "/services", icon: Layers, label: "IT Services", subtitle: "Helpdesk, M365 & Infra" },
   { href: "/pricing", icon: CreditCard, label: "Pricing", subtitle: "Silver, Gold & Platinum AMC" },
   { href: "/about", icon: Building2, label: "About Us", subtitle: "Active Corporate Experience" },
   { href: "/contact", icon: Mail, label: "Contact", subtitle: "Email & Direct WhatsApp" },
@@ -51,7 +51,7 @@ export default function Navbar() {
   }, [open]);
 
   const whatsappHref = buildWhatsAppUrl(
-    "Hi PrimeLayer IT & AI, I would like to discuss Corporate IT Support, AMC, or Apps/AI solutions."
+    "Hi PrimeLayer IT, I would like to discuss Corporate IT Support or AMC plans."
   );
 
   return (

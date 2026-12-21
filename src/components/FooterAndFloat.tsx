@@ -6,7 +6,7 @@ import WhatsAppIcon from "./WhatsAppIcon";
 
 export default function FooterAndFloat() {
   const waHref = buildWhatsAppUrl(
-    "Hi PrimeLayer IT & AI, I need Corporate IT Support, AMC, or App/AI solutions."
+    "Hi PrimeLayer IT, I need Corporate IT Support or AMC plans."
   );
 
   return (
@@ -50,7 +50,7 @@ export default function FooterAndFloat() {
           </div>
 
           <div className="flex flex-col items-start justify-between gap-3 text-xs text-slate-400 sm:flex-row sm:items-center sm:text-sm">
-            <span>© {new Date().getFullYear()} PrimeLayer IT &amp; AI. All rights reserved.</span>
+            <span>© {new Date().getFullYear()} PrimeLayer IT. All rights reserved.</span>
             <div className="flex flex-wrap items-center gap-5">
               <a href={`mailto:${SITE_CONFIG.email}`} className="text-[#38bdf8] hover:underline">
                 {SITE_CONFIG.email}

@@ -6,9 +6,9 @@ import SmoothScrollProvider from "@/components/SmoothScrollProvider";
 import TeamProcessSection from "@/components/TeamProcessSection";
 
 export const metadata = {
-  title: "About Us & Corporate IT Experience | PrimeLayer IT & AI",
+  title: "About Us & Corporate IT Experience | PrimeLayer IT",
   description:
-    "Meet our corporate-experienced IT consultants, Microsoft 365 engineers, mobile app developers, and AI architects actively working in enterprise environments.",
+    "Meet our corporate-experienced IT consultants, Microsoft 365 engineers, and service desk specialists actively working in enterprise environments.",
 };
 
 const CORPORATE_TOOLS = [
@@ -18,8 +18,6 @@ const CORPORATE_TOOLS = [
   "VPN, Firewall & Network Hygiene",
   "ITIL / SLA Ticket Governance",
   "Zero-Touch Laptop Onboarding",
-  "Next.js, React Native & Mobile Apps",
-  "Python, FastAPI & AI RAG Bots",
 ];
 
 export default function AboutPage() {
@@ -31,7 +29,7 @@ export default function AboutPage() {
           eyebrow="ABOUT US · ACTIVE CORPORATE EXPERIENCE"
           title="Real corporate IT experience,"
           highlight="not just theory."
-          description="Our engineers actively work inside live corporate IT ecosystems—managing Microsoft 365 tenants, endpoint security, employee onboarding, SLA service desks, and custom software & AI workflows."
+          description="Our engineers actively work inside live corporate IT ecosystems—managing Microsoft 365 tenants, endpoint security, employee onboarding, and SLA service desks."
         />
 
         {/* Corporate Team Photography + Standards Bar */}
@@ -42,7 +40,7 @@ export default function AboutPage() {
                 ENTERPRISE PLATFORMS WE ACTIVELY MANAGE
               </div>
               <h2 className="font-display mb-4 text-2xl font-bold text-[#0f172a]">
-                Hands-on corporate IT &amp; engineering execution.
+                Hands-on corporate IT execution.
               </h2>
               <div className="flex flex-wrap gap-2.5">
                 {CORPORATE_TOOLS.map((tool) => (
